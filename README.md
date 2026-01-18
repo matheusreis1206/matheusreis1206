@@ -1,16 +1,36 @@
 ## Hi there 👋
 
-<!--
-**matheusreis1206/matheusreis1206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Eu sou o Matheus Fenandes
 
-Here are some ideas to get you started:
+🎯 **Desenvolvedor em formação** | 🚀 Futuro Full Stack | 🧑‍💻 Iniciante na área de programação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho 30 anos e estou em transição de carreira para a área de tecnologia. Atualmente estudo **HTML, CSS e JavaScript**, com foco em construir uma base sólida para me tornar um **desenvolvedor Full Stack**.
+
+---
+
+### 🧠 Sobre mim
+- 📚 Estudando desenvolvimento web
+- 💻 Criando projetos práticos para evoluir minhas habilidades
+- 🎯 Objetivo: conquistar meu **primeiro emprego como programador**
+- 🚀 Sempre buscando aprender algo novo
+
+---
+
+### 🛠️ Tecnologias que estou estudando
+- 🌐 **HTML5**
+- 🎨 **CSS3**
+- ⚡ **JavaScript**
+
+📌 **Próximo passo:**  
+- ⚛️ **React**
+
+---
+
+### 🚀 Objetivos futuros
+- Me tornar **Desenvolvedor Full Stack**
+- Aprender Back-end (Node.js, APIs, Banco de Dados)
+- Trabalhar em projetos reais e em equipe
+- Evoluir constantemente como profissional
+
+
+
